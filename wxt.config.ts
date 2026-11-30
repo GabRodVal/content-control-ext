@@ -22,7 +22,8 @@ export default defineConfig({
         "data_collection_permissions": {
           "required":['none'],
           
-        }
+        },
+        "id": "5fe8bbd2-571c-4d52-bb88-863dc597504a"
       }
     }
   },

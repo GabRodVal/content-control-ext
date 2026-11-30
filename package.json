@@ -13,7 +13,9 @@
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "compile": "vue-tsc --noEmit",
-    "postinstall": "wxt prepare"
+    "postinstall": "wxt prepare",
+    "submit:init" : "wxt submit init",
+    "submit:test": "wxt submit --dry-run --chrome-zip .output/{name}-{version}-chrome.zip --firefox-zip .output/{name}-{version}-firefox.zip --firefox-sources-zip .output/{name}-{version}-sources.zip"
   },
   "dependencies": {
     "@wxt-dev/browser": "^0.3.8",
