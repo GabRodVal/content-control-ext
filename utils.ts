@@ -27,6 +27,8 @@ import type { BlockEntryImp } from "@/interfaces/BlockEntryImp";
 
 export function cleanDomainName(dName: string){
 
+    //const regDom = new RegExp(/^(((?!-))(xn--|_)?[a-z0-9-]{0,61}[a-z0-9]{1,1}\.)*(xn--)?([a-z0-9][a-z0-9\-]{0,60}|[a-z0-9-]{1,30}\.[a-z]{2,})$/)
+
     const validationReg = /^[a-zA-Z0-9]{1,61}[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]*(?:\.[a-zA-Z]{2,})+$/m;
     //const validationReg = /^(?:https?:\/\/)?(?:[^@\/\n]+@)?(?:www\.)?([^:\/\n]+)/igm
 
