@@ -2,7 +2,7 @@
   "name": "ozone-block",
   "description": "manifest.json description",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "scripts": {
     "dev": "wxt dev",
@@ -13,9 +13,7 @@
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "compile": "vue-tsc --noEmit",
-    "postinstall": "wxt prepare",
-    "submit:init" : "wxt submit init",
-    "submit:test": "wxt submit --dry-run --chrome-zip .output/{name}-{version}-chrome.zip --firefox-zip .output/{name}-{version}-firefox.zip --firefox-sources-zip .output/{name}-{version}-sources.zip"
+    "postinstall": "wxt prepare"
   },
   "dependencies": {
     "@wxt-dev/browser": "^0.3.8",
@@ -26,6 +24,7 @@
     "@wxt-dev/module-vue": "^1.0.1",
     "typescript": "5.6.3",
     "vue-tsc": "^3.3.14",
+    "web-ext": "^10.8.0",
     "wxt": "^0.21.5"
   }
 }

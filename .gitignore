@@ -27,3 +27,6 @@ web-ext.config.ts
 
 # Specific files
 todo.txt
+.env
+.env.submit
+.env.*

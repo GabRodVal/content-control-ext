@@ -5,7 +5,7 @@ export default defineConfig({
   manifest: {
     "name": "OzoneBlock",
     "description": "Extensão para controle de tempo de uso e navegação.",
-    "version":"1.0.2",
+    "version":"1.0.3",
     "version_name": "1.0",
     "permissions": [
       "storage",
@@ -23,7 +23,8 @@ export default defineConfig({
           "required":['none'],
           
         },
-        "id": "{5fe8bbd2-571c-4d52-bb88-863dc597504a}"
+        "id": "@OzoneBlock-crjgrv",
+        "update_url": "https://example.com/updates.json"
       }
     }
   },
