@@ -111,13 +111,13 @@ return all false
         <div class="settings-item">
             <p> Guia de Uso</p>
             <p>Em caso de dúvidas, acesse o guia da extensão</p>
-            <code>extensão.guia</code>
+            <code><a href="https://gabrodval.github.io/content-control-ext/">https://gabrodval.github.io/content-control-ext/</a></code>
         </div>
         <!--Formulário aqui-->
         <div class="settings-item">
             <p> Feedback</p>
             <p>Se possível, responda um rápido formulário sobre sua experiência com a extensão</p>
-            <code> https://forms.gle/LHsc2s2KGAiri2Ah6 </code>
+            <code><a href="https://forms.gle/LHsc2s2KGAiri2Ah6">https://forms.gle/LHsc2s2KGAiri2Ah6</a></code>
         </div>
     </div>
 </template>
